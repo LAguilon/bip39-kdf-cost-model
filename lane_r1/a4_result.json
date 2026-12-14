@@ -1,0 +1,30 @@
+{
+ "validated_2": true,
+ "validated_8": true,
+ "validated_80": true,
+ "compression_80r": {
+  "rounds": 80,
+  "schedule": true,
+  "vars": 374832,
+  "clauses": 1303088,
+  "clauses_per_round": 16288.6,
+  "gates": {
+   "xor2": 196608,
+   "and2": 121856,
+   "or2": 48128
+  }
+ },
+ "round_only_80r": {
+  "rounds": 80,
+  "schedule": false,
+  "vars": 287792,
+  "clauses": 978480,
+  "clauses_per_round": 12231.0,
+  "gates": {
+   "xor2": 143360,
+   "and2": 97280,
+   "or2": 35840
+  }
+ },
+ "wall_s": 1.97
+}

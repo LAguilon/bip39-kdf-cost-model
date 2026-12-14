@@ -1,0 +1,146 @@
+{
+ "model": "disjoint/additive survival",
+ "mixture": {
+  "p": [
+   "1/20",
+   "3/10",
+   "1/50",
+   "1/4",
+   "3/20"
+  ],
+  "c": [
+   "900",
+   "8",
+   "120",
+   "30",
+   "1"
+  ]
+ },
+ "index_p_over_c": [
+  "1/18000",
+  "3/80",
+  "1/6000",
+  "1/120",
+  "3/20"
+ ],
+ "smith_order": [
+  4,
+  1,
+  3,
+  2,
+  0
+ ],
+ "ET_disjoint_smith": "3123/10",
+ "ET_disjoint_natural": "25122/25",
+ "ratio_disjoint": "16748/5205",
+ "ET_indep_smith": "189117/400",
+ "ET_indep_natural": "40297591/40000",
+ "ratio_indep": "40297591/18911700",
+ "best_disjoint": [
+  4,
+  1,
+  3,
+  2,
+  0
+ ],
+ "best_indep": [
+  4,
+  1,
+  3,
+  2,
+  0
+ ],
+ "smith_is_argmin_disjoint": true,
+ "smith_is_argmin_indep": true,
+ "argmin_ties_disjoint": 1,
+ "n_permutations": 120,
+ "top3_disjoint": [
+  [
+   [
+    4,
+    1,
+    3,
+    2,
+    0
+   ],
+   "3123/10"
+  ],
+  [
+   [
+    1,
+    4,
+    3,
+    2,
+    0
+   ],
+   "1566/5"
+  ],
+  [
+   [
+    1,
+    3,
+    4,
+    2,
+    0
+   ],
+   "6349/20"
+  ]
+ ],
+ "conservation_T_max": "1059",
+ "mc_ET_smith": 312.77176,
+ "mc_ET_natural": 1004.9217625,
+ "frac_knapsack_B1000": {
+  "order": [
+   4,
+   1,
+   3,
+   2,
+   0
+  ],
+  "value": "13801/18000",
+  "taken": [
+   [
+    4,
+    "1"
+   ],
+   [
+    1,
+    "1"
+   ],
+   [
+    3,
+    "1"
+   ],
+   [
+    2,
+    "1"
+   ],
+   [
+    0,
+    "841/900"
+   ]
+  ],
+  "lambda": "1/18000"
+ },
+ "counterexample_integral_budget": {
+  "B": "100",
+  "priors": [
+   "9/10",
+   "1/20"
+  ],
+  "costs": [
+   "100",
+   "1"
+  ],
+  "smith_order": [
+   1,
+   0
+  ],
+  "hit_smith": "1/20",
+  "alt_order": [
+   0,
+   1
+  ],
+  "hit_alt": "9/10"
+ }
+}

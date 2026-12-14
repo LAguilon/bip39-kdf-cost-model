@@ -1,0 +1,24 @@
+{
+ "alt_methods_lane": {
+  "name_colon_hex": "386c18f6f708d8a18da8db8e87d29f38321bb1098e541cd50d9e901bdbf1f585",
+  "sha_of_sha_manifest": "4b4b0489f842f12b8d00b2fe48569edbc5bc3642dee8ed628f38b1dceaef0798",
+  "sorted_hex_concat": "ad7176bdd7f283bb43b97ea757833a0ca2ffba6528e02ed11de21610dd6fd48a"
+ },
+ "checks": 51,
+ "failed": 6,
+ "lane_f_digest": "0aa853d384eaa29e8ef982761af92da017dda0bf123e51c2b47e6ef2f48b3c04",
+ "n_lane": 24,
+ "n_nine_full": 38,
+ "n_nine_src": 36,
+ "nine_digest_full": "7d78df556f490f3f696bbb405fe474918a75be4b0988bce0fedc799226b13354",
+ "nine_digest_src": "7ac01b63f9990b1979e1f55d8886308513fa5669fcbfd291604e1ed5dd77a280",
+ "one_byte_witness": {
+  "file": "classify.py",
+  "flip_bit": 291464
+ },
+ "rename_witness": "classify.py -> classify_renamed.py",
+ "superseded": {
+  "09": "1a4fd6468b1b4adb21e4629471f8dc092dcee76959305ca49c6e5c89c3ffd8f1",
+  "lane_f": "ed5252317fa164b2472175b19c93e43458ed42017cf7553759015199dc77e24f"
+ }
+}

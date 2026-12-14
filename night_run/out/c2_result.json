@@ -1,0 +1,557 @@
+{
+ "model": {
+  "k_damaged": 4,
+  "n_words": 2048,
+  "wordlist": "synthetic 4-letter, prefix-unique",
+  "checksum": "BIP39 real SHA-256, 128-bit entropy"
+ },
+ "part_a_realistic": {
+  "alpha": 0.35,
+  "rows": [
+   {
+    "seed": 1000,
+    "slot_sizes": [
+     1,
+     1,
+     1,
+     3
+    ],
+    "soft_pops": 1,
+    "soft_valid": 1,
+    "recall_end": 15.702841,
+    "nonincreasing": true,
+    "hard_m90": 1,
+    "hard_kdf90": 0.0625,
+    "kdf_90": 1,
+    "gain_90": 0.0625
+   },
+   {
+    "seed": 1001,
+    "slot_sizes": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "soft_pops": 1,
+    "soft_valid": 1,
+    "recall_end": 15.638299,
+    "nonincreasing": true,
+    "hard_m90": 1,
+    "hard_kdf90": 0.0625,
+    "kdf_90": 1,
+    "gain_90": 0.0625
+   },
+   {
+    "seed": 1002,
+    "slot_sizes": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "soft_pops": 1,
+    "soft_valid": 1,
+    "recall_end": 16.0,
+    "nonincreasing": true,
+    "hard_m90": 1,
+    "hard_kdf90": 0.0625,
+    "kdf_90": 1,
+    "gain_90": 0.0625
+   },
+   {
+    "seed": 1003,
+    "slot_sizes": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "soft_pops": 1,
+    "soft_valid": 1,
+    "recall_end": 16.0,
+    "nonincreasing": true,
+    "hard_m90": 1,
+    "hard_kdf90": 0.0625,
+    "kdf_90": 1,
+    "gain_90": 0.0625
+   },
+   {
+    "seed": 1004,
+    "slot_sizes": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "soft_pops": 1,
+    "soft_valid": 1,
+    "recall_end": 16.0,
+    "nonincreasing": true,
+    "hard_m90": 1,
+    "hard_kdf90": 0.0625,
+    "kdf_90": 1,
+    "gain_90": 0.0625
+   },
+   {
+    "seed": 1005,
+    "slot_sizes": [
+     1,
+     1,
+     1,
+     2
+    ],
+    "soft_pops": 1,
+    "soft_valid": 1,
+    "recall_end": 15.031501,
+    "nonincreasing": true,
+    "hard_m90": 1,
+    "hard_kdf90": 0.0625,
+    "kdf_90": 1,
+    "gain_90": 0.0625
+   }
+  ],
+  "support_min": 1,
+  "support_median": 1,
+  "support_max": 3,
+  "max_gain_90": 0.0625,
+  "all_nonincreasing": true,
+  "probe": {
+   "seed": 1000,
+   "entropy_hex": "c76dabc219645a10772a88fafa6f2138",
+   "truth": [
+    1595,
+    874,
+    1924,
+    406,
+    557,
+    65,
+    1765,
+    648,
+    2007,
+    1691,
+    1602,
+    907
+   ],
+   "evidence": {
+    "2": [
+     {
+      "m": 0.65,
+      "w": 0.2333333333333333,
+      "n": 0.11666666666666665
+     },
+     {
+      "z": 0.65,
+      "s": 0.35
+     },
+     {
+      "k": 0.65,
+      "l": 0.2333333333333333,
+      "x": 0.11666666666666665
+     },
+     {
+      "s": 0.65,
+      "a": 0.2333333333333333,
+      "z": 0.11666666666666665
+     }
+    ],
+    "5": [
+     {
+      "q": 0.65,
+      "p": 0.19090909090909092,
+      "d": 0.09545454545454546,
+      "b": 0.06363636363636363
+     },
+     {
+      "l": 0.65,
+      "j": 0.2333333333333333,
+      "i": 0.11666666666666665
+     },
+     {
+      "e": 0.65,
+      "c": 0.2333333333333333,
+      "o": 0.11666666666666665
+     },
+     {
+      "w": 0.65,
+      "m": 0.2333333333333333,
+      "v": 0.11666666666666665
+     }
+    ],
+    "7": [
+     {
+      "w": 0.65,
+      "m": 0.2333333333333333,
+      "v": 0.11666666666666665
+     },
+     {
+      "m": 0.65,
+      "n": 0.2333333333333333,
+      "w": 0.11666666666666665
+     },
+     {
+      "o": 0.65,
+      "e": 0.2333333333333333,
+      "c": 0.11666666666666665
+     },
+     {
+      "c": 0.65,
+      "e": 0.2333333333333333,
+      "o": 0.11666666666666665
+     }
+    ],
+    "10": [
+     {
+      "a": 0.65,
+      "o": 0.2333333333333333,
+      "s": 0.11666666666666665
+     },
+     {
+      "k": 0.65,
+      "x": 0.2333333333333333,
+      "l": 0.11666666666666665
+     },
+     {
+      "m": 0.65,
+      "w": 0.2333333333333333,
+      "n": 0.11666666666666665
+     },
+     {
+      "d": 0.65,
+      "b": 0.19090909090909092,
+      "p": 0.09545454545454546,
+      "q": 0.06363636363636363
+     }
+    ]
+   },
+   "posteriors": {
+    "2": [
+     [
+      1.0,
+      1924
+     ]
+    ],
+    "5": [
+     [
+      1.0,
+      65
+     ]
+    ],
+    "7": [
+     [
+      1.0,
+      648
+     ]
+    ],
+    "10": [
+     [
+      0.9814275851799711,
+      1602
+     ],
+     [
+      0.012381609880019304,
+      968
+     ],
+     [
+      0.006190804940009652,
+      871
+     ]
+    ]
+   }
+  }
+ },
+ "support_vs_letters": {
+  "formula": "support ~= 2048 * prod|S_pos| / 26^4",
+  "letters_per_pos_for_support_3": 5.086524885238184
+ },
+ "part_b_geometric": {
+  "rows_90": [
+   {
+    "rho": 0.05,
+    "K": 1,
+    "n_soft_tuples": 5,
+    "n_hard_tuples": 16,
+    "kdf_soft": 0.3125,
+    "kdf_hard": 1.0,
+    "gain": 3.2,
+    "hard_words_per_slot": 2,
+    "soft_mass": 0.9774074999999998
+   },
+   {
+    "rho": 0.1,
+    "K": 1,
+    "n_soft_tuples": 5,
+    "n_hard_tuples": 16,
+    "kdf_soft": 0.3125,
+    "kdf_hard": 1.0,
+    "gain": 3.2,
+    "hard_words_per_slot": 2,
+    "soft_mass": 0.9185400000000001
+   },
+   {
+    "rho": 0.15,
+    "K": 2,
+    "n_soft_tuples": 15,
+    "n_hard_tuples": 16,
+    "kdf_soft": 0.9375,
+    "kdf_hard": 1.0,
+    "gain": 1.0666666666666667,
+    "hard_words_per_slot": 2,
+    "soft_mass": 0.9526614062499998
+   },
+   {
+    "rho": 0.2,
+    "K": 2,
+    "n_soft_tuples": 15,
+    "n_hard_tuples": 81,
+    "kdf_soft": 0.9375,
+    "kdf_hard": 5.0625,
+    "gain": 5.4,
+    "hard_words_per_slot": 3,
+    "soft_mass": 0.9011200000000004
+   },
+   {
+    "rho": 0.25,
+    "K": 3,
+    "n_soft_tuples": 35,
+    "n_hard_tuples": 81,
+    "kdf_soft": 2.1875,
+    "kdf_hard": 5.0625,
+    "gain": 2.3142857142857145,
+    "hard_words_per_slot": 3,
+    "soft_mass": 0.929443359375
+   },
+   {
+    "rho": 0.3,
+    "K": 4,
+    "n_soft_tuples": 70,
+    "n_hard_tuples": 256,
+    "kdf_soft": 4.375,
+    "kdf_hard": 16.0,
+    "gain": 3.657142857142857,
+    "hard_words_per_slot": 4,
+    "soft_mass": 0.9420323499999996
+   },
+   {
+    "rho": 0.5,
+    "K": 8,
+    "n_soft_tuples": 495,
+    "n_hard_tuples": 1296,
+    "kdf_soft": 30.9375,
+    "kdf_hard": 81.0,
+    "gain": 2.618181818181818,
+    "hard_words_per_slot": 6,
+    "soft_mass": 0.927001953125
+   },
+   {
+    "rho": 0.7,
+    "K": 17,
+    "n_soft_tuples": 5985,
+    "n_hard_tuples": 14641,
+    "kdf_soft": 374.0625,
+    "kdf_hard": 915.0625,
+    "gain": 2.446282372598162,
+    "hard_words_per_slot": 11,
+    "soft_mass": 0.9143942971578477
+   },
+   {
+    "rho": 0.8,
+    "K": 28,
+    "n_soft_tuples": 35960,
+    "n_hard_tuples": 83521,
+    "kdf_soft": 2247.5,
+    "kdf_hard": 5220.0625,
+    "gain": 2.3226084538375975,
+    "hard_words_per_slot": 17,
+    "soft_mass": 0.9069069090457393
+   },
+   {
+    "rho": 0.9,
+    "K": 61,
+    "n_soft_tuples": 677040,
+    "n_hard_tuples": 1500625,
+    "kdf_soft": 42315.0,
+    "kdf_hard": 93789.0625,
+    "gain": 2.2164495450785773,
+    "hard_words_per_slot": 35,
+    "soft_mass": 0.9004471748135984
+   },
+   {
+    "rho": 0.95,
+    "K": 128,
+    "n_soft_tuples": 12082785,
+    "n_hard_tuples": 26873856,
+    "kdf_soft": 755174.0625,
+    "kdf_hard": 1679616.0,
+    "gain": 2.2241441853016504,
+    "hard_words_per_slot": 72,
+    "soft_mass": 0.9007716955742169
+   },
+   {
+    "rho": 0.98,
+    "K": 329,
+    "n_soft_tuples": 503167995,
+    "n_hard_tuples": 1073283121,
+    "kdf_soft": 31447999.6875,
+    "kdf_hard": 67080195.0625,
+    "gain": 2.133051250606669,
+    "hard_words_per_slot": 181,
+    "soft_mass": 0.9010134722125769
+   }
+  ],
+  "rows_99": [
+   {
+    "rho": 0.05,
+    "K": 2,
+    "n_soft_tuples": 15,
+    "n_hard_tuples": 16,
+    "kdf_soft": 0.9375,
+    "kdf_hard": 1.0,
+    "gain": 1.0666666666666667,
+    "hard_words_per_slot": 2,
+    "soft_mass": 0.9977701562499998
+   },
+   {
+    "rho": 0.1,
+    "K": 3,
+    "n_soft_tuples": 35,
+    "n_hard_tuples": 81,
+    "kdf_soft": 2.1875,
+    "kdf_hard": 5.0625,
+    "gain": 2.3142857142857145,
+    "hard_words_per_slot": 3,
+    "soft_mass": 0.9972720000000002
+   },
+   {
+    "rho": 0.15,
+    "K": 4,
+    "n_soft_tuples": 70,
+    "n_hard_tuples": 256,
+    "kdf_soft": 4.375,
+    "kdf_hard": 16.0,
+    "gain": 3.657142857142857,
+    "hard_words_per_slot": 4,
+    "soft_mass": 0.9971461263671872
+   },
+   {
+    "rho": 0.2,
+    "K": 5,
+    "n_soft_tuples": 126,
+    "n_hard_tuples": 256,
+    "kdf_soft": 7.875,
+    "kdf_hard": 16.0,
+    "gain": 2.0317460317460316,
+    "hard_words_per_slot": 4,
+    "soft_mass": 0.9969336320000005
+   },
+   {
+    "rho": 0.25,
+    "K": 5,
+    "n_soft_tuples": 126,
+    "n_hard_tuples": 625,
+    "kdf_soft": 7.875,
+    "kdf_hard": 39.0625,
+    "gain": 4.9603174603174605,
+    "hard_words_per_slot": 5,
+    "soft_mass": 0.9900054931640625
+   },
+   {
+    "rho": 0.3,
+    "K": 7,
+    "n_soft_tuples": 330,
+    "n_hard_tuples": 625,
+    "kdf_soft": 20.625,
+    "kdf_hard": 39.0625,
+    "gain": 1.893939393939394,
+    "hard_words_per_slot": 5,
+    "soft_mass": 0.9957091059999995
+   },
+   {
+    "rho": 0.5,
+    "K": 13,
+    "n_soft_tuples": 2380,
+    "n_hard_tuples": 6561,
+    "kdf_soft": 148.75,
+    "kdf_hard": 410.0625,
+    "gain": 2.7567226890756302,
+    "hard_words_per_slot": 9,
+    "soft_mass": 0.9936370849609375
+   },
+   {
+    "rho": 0.7,
+    "K": 26,
+    "n_soft_tuples": 27405,
+    "n_hard_tuples": 83521,
+    "kdf_soft": 1712.8125,
+    "kdf_hard": 5220.0625,
+    "gain": 3.04765553731071,
+    "hard_words_per_slot": 17,
+    "soft_mass": 0.9906834326888229
+   },
+   {
+    "rho": 0.8,
+    "K": 43,
+    "n_soft_tuples": 178365,
+    "n_hard_tuples": 531441,
+    "kdf_soft": 11147.8125,
+    "kdf_hard": 33215.0625,
+    "gain": 2.979513918089311,
+    "hard_words_per_slot": 27,
+    "soft_mass": 0.9906985856696363
+   },
+   {
+    "rho": 0.9,
+    "K": 93,
+    "n_soft_tuples": 3464840,
+    "n_hard_tuples": 10556001,
+    "kdf_soft": 216552.5,
+    "kdf_hard": 659750.0625,
+    "gain": 3.0466056152665058,
+    "hard_words_per_slot": 57,
+    "soft_mass": 0.9901074669025909
+   },
+   {
+    "rho": 0.95,
+    "K": 194,
+    "n_soft_tuples": 62117055,
+    "n_hard_tuples": 187388721,
+    "kdf_soft": 3882315.9375,
+    "kdf_hard": 11711795.0625,
+    "gain": 3.0167032387481987,
+    "hard_words_per_slot": 117,
+    "soft_mass": 0.9902428943775359
+   },
+   {
+    "rho": 0.98,
+    "K": 495,
+    "n_soft_tuples": 2552446876,
+    "n_hard_tuples": 7780827681,
+    "kdf_soft": 159527929.75,
+    "kdf_hard": 486301730.0625,
+    "gain": 3.0483798719421418,
+    "hard_words_per_slot": 297,
+    "soft_mass": 0.9900413610170491
+   }
+  ],
+  "crossover_rho_gain2": {
+   "min_gain_support_ge3": 2.133051250606669,
+   "max_gain_support_ge3": 5.4,
+   "asymptotic_gain_rho098": 2.133051250606669,
+   "min_gain99_support_ge3": 1.893939393939394,
+   "note": "ratio is non-monotone at trivial support (integer block effects); the robust claim is the support>=3 range and the rho->1 limit"
+  },
+  "check_rho0.7": {
+   "analytic_K": 17,
+   "analytic_n_soft": 5985,
+   "mass_rank90": 5222,
+   "mass_bracket_low": 4845,
+   "mass_bracket_ok": true,
+   "mass_agreement_note": "enumerator stops inside the tie block S=K, so rank in (C(K+3,4), C(K+4,4)] is exact",
+   "mass_nonincreasing": true,
+   "enum_pops": 11010,
+   "enum_rank90": 3641,
+   "enum_kdf90": 226,
+   "note": "16x checksum estimator is unbiased for mass but noisy in count when the mass curve is flat; mass_rank90 is the exact oracle"
+  }
+ }
+}

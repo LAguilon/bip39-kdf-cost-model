@@ -1,0 +1,7 @@
+# FINAL integrity state after F-4 (authoritative; kept OUTSIDE both hashed roots)
+# tool: research_kb/09_kdf_cost_model/scripts/verify_tree.py  (octomath-tree-v2)
+# algorithm: sha256 over sorted(key || NUL || bytes), no exclusions
+# date: 2026-12-13
+root=research_kb/09_kdf_cost_model            digest=fe0d7bbf6add407fe69e77d0a9bff8e848126e6475f3eea29a1b339badecfbf4  files=41
+root=research_kb/09_kdf_cost_model/lane_f     digest=4ebd554e7ebf5a2db3961bb640af39c973127671238293c9882b398bfcdb71e3  files=28
+bytecode: 0 __pycache__ dirs, 0 .pyc files in either root

@@ -1,0 +1,85 @@
+[
+  {
+    "engagement_id": "F1-REAL-001",
+    "artifact_label": "Corey Phillips kitten passphrase puzzle (0.01 BTC, 2019)",
+    "mode": "M4",
+    "n_words": 24,
+    "k_claimed": 0,
+    "k_actual": 0,
+    "fanout_mode": "SINGLE_PRED",
+    "b_pass_lo": 30,
+    "b_pass_hi": 128,
+    "rank0_flags": [],
+    "has_xpub": false,
+    "has_child_priv": false,
+    "tier_claimed": "T3",
+    "tier_verified": "T3",
+    "v_sats": 1001900,
+    "swept": false,
+    "swept_n": 1,
+    "swept_hit": 0,
+    "fleet": "ECO",
+    "raw_seed_present": false,
+    "published_as_puzzle": {
+      "kind": "bounty_page",
+      "ref": "https://corey-lyle-phillips.medium.com/part-1-3-turn-your-photos-into-bitcoin-private-keys-addresses-57669771cf7a",
+      "author_is_owner": true,
+      "resolved": true,
+      "owner": "Corey Phillips",
+      "published_at": "2019-07-09",
+      "note": "Owner's article publishes the method, the funded address and the puzzle terms. The 24-word mnemonic is public; only the BIP39 passphrase is unknown, so k_claimed=0 and the unknown is carried on b_pass, not on k. No seed material is stored here."
+    },
+    "evidence": {
+      "target_address": "bc1qcyrndzgy036f6ax370g8zyvlw86ulawgt0246r",
+      "matching_txid": "c3a8c1eedc3512cc92e8798eb240d81bcb2446dfe91339bbafd5e9687c3c663d",
+      "utxo_live": true,
+      "utxo_sats": 1001900,
+      "utxo_checked_at": "2026-12-13",
+      "funding_txids": [
+        "c3a8c1eedc3512cc92e8798eb240d81bcb2446dfe91339bbafd5e9687c3c663d",
+        "1e4c42f9aedfbdea00c2134af18de6d449a1a88565486a4de5b749634ecc07d8"
+      ],
+      "utxo_source": "blockstream.info/api/address/<address> (read-only)"
+    },
+    "b_pass_note": "b_pass [30,128]: the low end is the ~1.16e9 candidates already tested upstream; the high end declares the passphrase as not enumerable (arbitrary string), not a claim that it has exactly 128 bits. Stage 2 grades the worse end, so the row is INFEASIBLE.",
+    "artifact_fingerprint": "sha256:0210a44b2b3d8acd904fcb99730d86d30032de3b9b106b90aadd881900021b67"
+  },
+  {
+    "engagement_id": "F1-REAL-002",
+    "artifact_label": "Alistair Milne 1 BTC 12-word seed giveaway (2020)",
+    "mode": "M4",
+    "n_words": 12,
+    "k_claimed": 4,
+    "k_actual": 4,
+    "fanout_mode": "SINGLE_PRED",
+    "b_pass_lo": 0,
+    "b_pass_hi": 0,
+    "rank0_flags": [],
+    "has_xpub": false,
+    "has_child_priv": false,
+    "tier_claimed": "T2",
+    "tier_verified": "T2",
+    "v_sats": 100000000,
+    "swept": true,
+    "swept_n": 1,
+    "swept_hit": 1,
+    "fleet": "ECO",
+    "raw_seed_present": false,
+    "published_as_puzzle": {
+      "kind": "bounty_page",
+      "ref": "https://x.com/alistairmilne/status/1266037520715915267",
+      "author_is_owner": true,
+      "resolved": true,
+      "owner": "Alistair Milne",
+      "published_at": "2020-05-29",
+      "note": "Owner announced a 1 BTC giveaway and released seed words/clues over ~30 days. Eight of twelve words were public when the wallet was swept on 2020-06-17; the minimum published k is 4."
+    },
+    "evidence": {
+      "header": "BIP39-12/en; target 3HX5tttedDehKWTTGpxaPAbo157fnjn89s; 8/12 words public by 2020-06-17; words 9-12 withheld",
+      "checksum": null,
+      "partial_seed_fingerprint": null
+    },
+    "evidence_note": "Header only, deliberately: the artifact cannot pass k<=3, so no seed material was fetched, stored or hashed.",
+    "artifact_fingerprint": "sha256:c72e633de6f920c67b69e6c47b07293742899c7c3442301512a6a5c1dc681956"
+  }
+]

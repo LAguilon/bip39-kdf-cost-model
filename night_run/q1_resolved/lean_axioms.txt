@@ -1,0 +1,14 @@
+'Q1Div.et_swap' depends on axioms: [propext, Quot.sound]
+'Q1Div.et_swap_strict' depends on axioms: [propext, Quot.sound]
+'Q1Div.split_density_invariant' depends on axioms: [propext, Quot.sound]
+'Q1Div.split_lowers_et' depends on axioms: [propext, Quot.sound]
+'Q1Div.budget_move_monotone' depends on axioms: [propext]
+'Q1Div.budget_move_strict' depends on axioms: [propext]
+'Q1Div.two_item_upper_bound' depends on axioms: [propext, Quot.sound]
+'Q1Div.greedy_two_item_any_B_under' depends on axioms: [propext, Quot.sound]
+'Q1Div.greedy_two_item_any_B_over' depends on axioms: [propext, Quot.sound]
+'Q1Div.greedy_two_item_any_B' depends on axioms: [propext, Quot.sound]
+'Q1Div.instance_bound' depends on axioms: [propext, Quot.sound]
+'Q1Div.instance_attained' does not depend on any axioms
+'Q1Div.instance_beats_all_in' does not depend on any axioms
+'Q1Div.instance_0941_gt_090' does not depend on any axioms

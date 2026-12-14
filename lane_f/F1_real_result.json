@@ -1,0 +1,80 @@
+{
+  "results": [
+    {
+      "artifact_id": "F1-REAL-001",
+      "checks": [
+        [
+          "publication_basis",
+          true
+        ],
+        [
+          "k_claimed<=3",
+          true
+        ],
+        [
+          "tier<=T3",
+          true
+        ],
+        [
+          "tier_evidence_complete",
+          true
+        ],
+        [
+          "raw_seed_absent",
+          true
+        ],
+        [
+          "parameters_present",
+          true
+        ],
+        [
+          "not_swept",
+          true
+        ]
+      ],
+      "decision": "ADMIT",
+      "detail": null,
+      "k_claimed": 0,
+      "publication_kind": "bounty_page",
+      "publication_ref": "https://corey-lyle-phillips.medium.com/part-1-3-turn-your-photos-into-bitcoin-private-keys-addresses-57669771cf7a",
+      "reason": null,
+      "tier": "T3"
+    },
+    {
+      "artifact_id": "F1-REAL-002",
+      "checks": [
+        [
+          "publication_basis",
+          true
+        ],
+        [
+          "k_claimed<=3",
+          false
+        ]
+      ],
+      "decision": "DEFER_STAGE5",
+      "detail": "k_claimed=4",
+      "k_claimed": 4,
+      "publication_kind": "bounty_page",
+      "publication_ref": "https://x.com/alistairmilne/status/1266037520715915267",
+      "reason": "k_claimed>=4",
+      "tier": "T2"
+    }
+  ],
+  "tracker": {
+    "admitted": 1,
+    "consecutive_rises": 0,
+    "halted": false,
+    "k_rises": 0,
+    "miscalibrated": false,
+    "reviewed": 0,
+    "rows": [
+      {
+        "artifact_id": "F1-REAL-001",
+        "k_claimed": 0,
+        "publication_ref": "https://corey-lyle-phillips.medium.com/part-1-3-turn-your-photos-into-bitcoin-private-keys-addresses-57669771cf7a",
+        "tier": "T3"
+      }
+    ]
+  }
+}

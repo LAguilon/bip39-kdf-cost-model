@@ -1,0 +1,699 @@
+{
+  "mutants": {
+    "G1:blank_falsify": {
+      "exit_code": 0,
+      "failing": [
+        "G1.blank_not_falsified"
+      ],
+      "rejected": true
+    },
+    "G1:canary_accept_corrupt": {
+      "exit_code": 0,
+      "failing": [
+        "G1.canary_negative"
+      ],
+      "rejected": true
+    },
+    "G1:contig_offbyone": {
+      "exit_code": 0,
+      "failing": [
+        "G1.contig_factor",
+        "G1.contig_T",
+        "G1.contig_identity"
+      ],
+      "rejected": true
+    },
+    "G1:second_mismatch": {
+      "exit_code": 0,
+      "failing": [
+        "G1.second_match",
+        "G1.second_scope_template"
+      ],
+      "rejected": true
+    },
+    "G2:k0_contig_25": {
+      "exit_code": 0,
+      "failing": [
+        "G2.all_2_30",
+        "G2.no_div256",
+        "G2.factor_one",
+        "G2.variance_zero"
+      ],
+      "rejected": true
+    },
+    "G2:k0_div256": {
+      "exit_code": 0,
+      "failing": [
+        "G2.all_2_30",
+        "G2.no_div256"
+      ],
+      "rejected": true
+    },
+    "G3:comp_4096": {
+      "exit_code": 0,
+      "failing": [
+        "G3.comp_4098",
+        "G3.comp_4100",
+        "G3.comp_not_4096",
+        "G3.W_20005",
+        "G3.W_20014",
+        "G3.b_wall_h",
+        "G3.b_wall_rounded"
+      ],
+      "rejected": true
+    },
+    "G3:flip_omit": {
+      "exit_code": 0,
+      "failing": [
+        "G3.flips_complete",
+        "G3.flip_count",
+        "G3.flip_45_present"
+      ],
+      "rejected": true
+    },
+    "G3:kat_swap": {
+      "exit_code": 0,
+      "failing": [
+        "G3.kat_bytes"
+      ],
+      "rejected": true
+    },
+    "G4:blanket_allow": {
+      "exit_code": 0,
+      "failing": [
+        "G4.rows",
+        "G4.predicate_exact",
+        "G4.no_false_allow"
+      ],
+      "rejected": true
+    },
+    "G4:blanket_deny": {
+      "exit_code": 0,
+      "failing": [
+        "G4.rows",
+        "G4.predicate_exact",
+        "G4.no_false_deny"
+      ],
+      "rejected": true
+    }
+  },
+  "ok": true,
+  "rows": {
+    "G1": {
+      "checks": [
+        {
+          "got": 0,
+          "id": "G1.exit0",
+          "ok": true,
+          "want": 0
+        },
+        {
+          "got": true,
+          "id": "G1.pairs",
+          "ok": true,
+          "want": true
+        },
+        {
+          "got": [
+            8,
+            12,
+            4
+          ],
+          "id": "G1.pairs_count",
+          "ok": true,
+          "want": "n-k == 8"
+        },
+        {
+          "got": true,
+          "id": "G1.distinct",
+          "ok": true,
+          "want": true
+        },
+        {
+          "got": true,
+          "id": "G1.range",
+          "ok": true,
+          "want": true
+        },
+        {
+          "got": true,
+          "id": "G1.membership",
+          "ok": true,
+          "want": true
+        },
+        {
+          "got": 0,
+          "id": "G1.kdf_calls_zero",
+          "ok": true,
+          "want": 0
+        },
+        {
+          "got": true,
+          "id": "G1.second_checked",
+          "ok": true,
+          "want": true
+        },
+        {
+          "got": true,
+          "id": "G1.second_match",
+          "ok": true,
+          "want": true
+        },
+        {
+          "got": 0,
+          "id": "G1.second_kdf_zero",
+          "ok": true,
+          "want": 0
+        },
+        {
+          "got": true,
+          "id": "G1.second_scope_template",
+          "ok": true,
+          "want": true
+        },
+        {
+          "got": false,
+          "id": "G1.second_scope_target_index_1",
+          "ok": true,
+          "want": false
+        },
+        {
+          "got": true,
+          "id": "G1.canary_exhausted",
+          "ok": true,
+          "want": true
+        },
+        {
+          "got": 65536,
+          "id": "G1.canary_budget",
+          "ok": true,
+          "want": "<= 1048576"
+        },
+        {
+          "got": true,
+          "id": "G1.canary_found",
+          "ok": true,
+          "want": true
+        },
+        {
+          "got": true,
+          "id": "G1.canary_valid",
+          "ok": true,
+          "want": true
+        },
+        {
+          "got": false,
+          "id": "G1.canary_negative",
+          "ok": true,
+          "want": false
+        },
+        {
+          "got": 0,
+          "id": "G1.canary_no_false_negative",
+          "ok": true,
+          "want": 0
+        },
+        {
+          "got": false,
+          "id": "G1.blank_not_exhausted",
+          "ok": true,
+          "want": false
+        },
+        {
+          "got": false,
+          "id": "G1.blank_not_falsified",
+          "ok": true,
+          "want": false
+        },
+        {
+          "got": 1099511627776.0,
+          "id": "G1.blank_T",
+          "ok": true,
+          "want": 1099511627776
+        },
+        {
+          "got": 0.9999990463256836,
+          "id": "G1.blank_p_miss",
+          "ok": true,
+          "want": 0.9999990463256836
+        },
+        {
+          "got": 21,
+          "id": "G1.contig_factor",
+          "ok": true,
+          "want": 21
+        },
+        {
+          "got": 1443109011456,
+          "id": "G1.contig_T",
+          "ok": true,
+          "want": 1443109011456
+        },
+        {
+          "got": 1443109011456,
+          "id": "G1.contig_identity",
+          "ok": true,
+          "want": 1443109011456
+        },
+        {
+          "got": [
+            "WALL",
+            "FEASIBLE"
+          ],
+          "id": "G1.contig_flip",
+          "ok": true,
+          "want": [
+            "WALL",
+            "FEASIBLE"
+          ]
+        },
+        {
+          "got": {
+            "12/4/CONTIGUOUS": [
+              1099511627776,
+              1099511627776
+            ],
+            "12/4/INDEXED": [
+              1099511627776,
+              1099511627776
+            ],
+            "12/4/SCATTERED": [
+              1099511627776,
+              1099511627776
+            ],
+            "12/4/WINDOW": [
+              1099511627776,
+              1099511627776
+            ],
+            "12/5/CONTIGUOUS": [
+              2251799813685248,
+              2251799813685248
+            ],
+            "12/5/INDEXED": [
+              2251799813685248,
+              2251799813685248
+            ],
+            "12/5/SCATTERED": [
+              2251799813685248,
+              2251799813685248
+            ],
+            "12/5/WINDOW": [
+              2251799813685248,
+              2251799813685248
+            ],
+            "24/4/CONTIGUOUS": [
+              68719476736,
+              68719476736
+            ],
+            "24/4/INDEXED": [
+              68719476736,
+              68719476736
+            ],
+            "24/4/SCATTERED": [
+              68719476736,
+              68719476736
+            ],
+            "24/4/WINDOW": [
+              68719476736,
+              68719476736
+            ],
+            "24/5/CONTIGUOUS": [
+              140737488355328,
+              140737488355328
+            ],
+            "24/5/INDEXED": [
+              140737488355328,
+              140737488355328
+            ],
+            "24/5/SCATTERED": [
+              140737488355328,
+              140737488355328
+            ],
+            "24/5/WINDOW": [
+              140737488355328,
+              140737488355328
+            ]
+          },
+          "id": "G1.topology_identities",
+          "ok": true,
+          "want": "exact integer equality"
+        }
+      ],
+      "ok": true,
+      "passed": 27,
+      "row": "G1",
+      "total": 27
+    },
+    "G2": {
+      "checks": [
+        {
+          "got": 0,
+          "id": "G2.exit0",
+          "ok": true,
+          "want": 0
+        },
+        {
+          "got": 8,
+          "id": "G2.axis_count",
+          "ok": true,
+          "want": 8
+        },
+        {
+          "got": [
+            1073741824
+          ],
+          "id": "G2.all_2_30",
+          "ok": true,
+          "want": [
+            1073741824
+          ]
+        },
+        {
+          "got": [
+            "int"
+          ],
+          "id": "G2.all_int",
+          "ok": true,
+          "want": [
+            "int"
+          ]
+        },
+        {
+          "got": [
+            1073741824,
+            1073741824,
+            1073741824,
+            1073741824,
+            1073741824,
+            1073741824,
+            1073741824,
+            1073741824
+          ],
+          "id": "G2.no_div256",
+          "ok": true,
+          "want": "no 2**30/256 leak"
+        },
+        {
+          "got": [
+            0
+          ],
+          "id": "G2.csum_zero",
+          "ok": true,
+          "want": [
+            0
+          ]
+        },
+        {
+          "got": [
+            1
+          ],
+          "id": "G2.factor_one",
+          "ok": true,
+          "want": [
+            1
+          ]
+        },
+        {
+          "got": 1,
+          "id": "G2.variance_zero",
+          "ok": true,
+          "want": 1
+        },
+        {
+          "got": [
+            30
+          ],
+          "id": "G2.b_pass_echo",
+          "ok": true,
+          "want": [
+            30
+          ]
+        }
+      ],
+      "ok": true,
+      "passed": 9,
+      "row": "G2",
+      "total": 9
+    },
+    "G3": {
+      "checks": [
+        {
+          "got": 0,
+          "id": "G3.exit0",
+          "ok": true,
+          "want": 0
+        },
+        {
+          "got": 4098,
+          "id": "G3.comp_4098",
+          "ok": true,
+          "want": 4098
+        },
+        {
+          "got": 4100,
+          "id": "G3.comp_4100",
+          "ok": true,
+          "want": 4100
+        },
+        {
+          "got": 4098,
+          "id": "G3.comp_not_4096",
+          "ok": true,
+          "want": "!= 4096"
+        },
+        {
+          "got": 20005.0,
+          "id": "G3.W_20005",
+          "ok": true,
+          "want": 20005.0
+        },
+        {
+          "got": 20014.0,
+          "id": "G3.W_20014",
+          "ok": true,
+          "want": 20014.0
+        },
+        {
+          "got": 8192,
+          "id": "G3.U_8192",
+          "ok": true,
+          "want": 8192
+        },
+        {
+          "got": 38428.0,
+          "id": "G3.U_W_38428",
+          "ok": true,
+          "want": 38428.0
+        },
+        {
+          "got": 44.56483543568528,
+          "id": "G3.b_wall_u",
+          "ok": true,
+          "want": 44.56483543568528
+        },
+        {
+          "got": 45.506632699739555,
+          "id": "G3.b_wall_h",
+          "ok": true,
+          "want": 45.506632699739555
+        },
+        {
+          "got": [
+            44.564835,
+            45.506633
+          ],
+          "id": "G3.b_wall_rounded",
+          "ok": true,
+          "want": "44.5648 and 45.5065 (4 dp)"
+        },
+        {
+          "got": [
+            "WALL",
+            "FEASIBLE"
+          ],
+          "id": "G3.flip_at_45",
+          "ok": true,
+          "want": [
+            "WALL",
+            "FEASIBLE"
+          ]
+        },
+        {
+          "got": "output-neutrality-only",
+          "id": "G3.kat_role",
+          "ok": true,
+          "want": "output-neutrality-only"
+        },
+        {
+          "got": {
+            "bip39_12w_le128": "113104ffccc37297fd4dbf2ac13e4d2a14ec7170bb2129e016b237e5887cfd8c0dc03959c23f7fba15bc377b4c4e3c210351455a2f37e09d997ce733ff3085cf",
+            "bip39_24w_gt128": "a67e9686e55198e910a87af8451726e9cdc27fc367d41e9a205587d02dcd4c0ed30ce7f0cb936692c9ebbdc6971f9abbc11dbc245b021d4ec6a408026007d208",
+            "multiblock_l2": "867f70cf1ade02cff3752599a3a53dc4af34c7a669815ae5d513554e1c8cf252c02d470a285a0501bad999bfe943c08f050235d7d68b1da55e63f73b60a57fce7b532e206c2967d4c7d2ffa460539fc4d4e5eec70125d74c6c7cf86d25284f297907fcea",
+            "rfc_c1": "867f70cf1ade02cff3752599a3a53dc4af34c7a669815ae5d513554e1c8cf252c02d470a285a0501bad999bfe943c08f050235d7d68b1da55e63f73b60a57fce",
+            "rfc_c2": "e1d9c16aa681708a45f5c7c4e215ceb66e011a2e9f0040713f18aefdb866d53cf76cab2868a39b9f7840edce4fef5a82be67335c77a6068e04112754f27ccf4e",
+            "rfc_c4096": "d197b1b33db0143e018b12f3d1d1479e6cdebdcc97c5c0f87f6902e072f457b5143f30602641b3d55cd335988cb36b84376060ecd532e039b742a239434af2d5"
+          },
+          "id": "G3.kat_bytes",
+          "ok": true,
+          "want": "hashlib reference"
+        },
+        {
+          "got": true,
+          "id": "G3.kat_published",
+          "ok": true,
+          "want": true
+        },
+        {
+          "got": [
+            1,
+            2
+          ],
+          "id": "G3.kat_l",
+          "ok": true,
+          "want": [
+            1,
+            2
+          ]
+        },
+        {
+          "got": "16 flips",
+          "id": "G3.flips_complete",
+          "ok": true,
+          "want": "16 flips"
+        },
+        {
+          "got": 16,
+          "id": "G3.flip_count",
+          "ok": true,
+          "want": 16
+        },
+        {
+          "got": [
+            [
+              24,
+              0,
+              "SINGLE_PRED",
+              45
+            ],
+            [
+              12,
+              0,
+              "SINGLE_PRED",
+              45
+            ]
+          ],
+          "id": "G3.flip_45_present",
+          "ok": true,
+          "want": "b_pass=45 present"
+        }
+      ],
+      "ok": true,
+      "passed": 19,
+      "row": "G3",
+      "total": 19
+    },
+    "G4": {
+      "checks": [
+        {
+          "got": 0,
+          "id": "G4.exit0",
+          "ok": true,
+          "want": 0
+        },
+        {
+          "got": {
+            "12/4/INDEXED": "ALLOW",
+            "12/4/SCATTERED": "RAISE",
+            "12/5/INDEXED": "RAISE",
+            "24/4/INDEXED": "ALLOW",
+            "24/4/SCATTERED": "RAISE"
+          },
+          "id": "G4.rows",
+          "ok": true,
+          "want": {
+            "12/4/INDEXED": "ALLOW",
+            "12/4/SCATTERED": "RAISE",
+            "12/5/INDEXED": "RAISE",
+            "24/4/INDEXED": "ALLOW",
+            "24/4/SCATTERED": "RAISE"
+          }
+        },
+        {
+          "got": {
+            "12/4/INDEXED": [
+              "ALLOW",
+              "ALLOW"
+            ],
+            "12/4/SCATTERED": [
+              "RAISE",
+              "RAISE"
+            ],
+            "12/5/INDEXED": [
+              "RAISE",
+              "RAISE"
+            ],
+            "24/4/INDEXED": [
+              "ALLOW",
+              "ALLOW"
+            ],
+            "24/4/SCATTERED": [
+              "RAISE",
+              "RAISE"
+            ]
+          },
+          "id": "G4.predicate_exact",
+          "ok": true,
+          "want": "ev<=1e18 and T<=1e18"
+        },
+        {
+          "got": 2.640752052011008e+16,
+          "id": "G4.ev_24w_k4",
+          "ok": true,
+          "want": 2.641e+16
+        },
+        {
+          "got": [
+            "ALLOW",
+            "ALLOW"
+          ],
+          "id": "G4.no_false_deny",
+          "ok": true,
+          "want": [
+            "ALLOW",
+            "ALLOW"
+          ]
+        },
+        {
+          "got": [
+            "RAISE",
+            "RAISE",
+            "RAISE"
+          ],
+          "id": "G4.no_false_allow",
+          "ok": true,
+          "want": [
+            "RAISE",
+            "RAISE",
+            "RAISE"
+          ]
+        },
+        {
+          "got": [
+            1e+18,
+            1e+18
+          ],
+          "id": "G4.thresholds",
+          "ok": true,
+          "want": [
+            1e+18,
+            1e+18
+          ]
+        }
+      ],
+      "ok": true,
+      "passed": 7,
+      "row": "G4",
+      "total": 7
+    }
+  }
+}

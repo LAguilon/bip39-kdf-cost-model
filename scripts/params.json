@@ -1,0 +1,72 @@
+{
+  "anchors": {
+    "W_H": 19619.75,
+    "W_U": 38042.75,
+    "comps_H": 4096,
+    "comps_U": 8192
+  },
+  "b_pass_default": 0,
+  "ceiling_bits": 59.794705707972525,
+  "core_ns_per_unit": 40.0,
+  "delta_marg_ns": 15430.0,
+  "ecmult_gen_ns": 15000.0,
+  "ecmult_var_ns": 45000.0,
+  "evm_budget": 1e+18,
+  "fanout": {
+    "modes": [
+      "SINGLE_PRED",
+      "FULL_FANOUT"
+    ],
+    "n_hypotheses": 10,
+    "w_full_fanout": 384280.0,
+    "w_single_pred": 38428.0
+  },
+  "fleets": {
+    "ECO": {
+      "cores": 4000.0,
+      "ev_s": 100000000000.0,
+      "j_per_ev": 1.3e-07,
+      "n_gpus": 32.5,
+      "power_kw": 13.0,
+      "power_kw_band": [
+        10.0,
+        16.0
+      ],
+      "usd_per_gpu_hr": 0.0,
+      "usd_per_kwh": 0.05,
+      "usd_per_mwh": 50.0,
+      "w_per_core": 3.25
+    },
+    "SPOT": {
+      "cores": 40000.0,
+      "ev_s": 1000000000000.0,
+      "j_per_ev": 1.3e-07,
+      "n_gpus": 325.0,
+      "power_kw": 130.0,
+      "power_kw_band": [
+        100.0,
+        160.0
+      ],
+      "usd_per_gpu_hr": 0.25,
+      "usd_per_kwh": 0.0,
+      "usd_per_mwh": 625.0,
+      "w_per_core": 3.25
+    }
+  },
+  "floor_ns": 16169.31,
+  "j_per_ev": 1.3e-07,
+  "j_per_ev_band": [
+    1e-07,
+    1.6e-07
+  ],
+  "j_per_ev_old": 3e-09,
+  "j_per_ev_ratio": 43.333333,
+  "k_star": 45.72,
+  "pass": "09C-3",
+  "verdicts": [
+    "RANK-0",
+    "FEASIBLE",
+    "WALL",
+    "INFEASIBLE"
+  ]
+}

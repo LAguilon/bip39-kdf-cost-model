@@ -1,0 +1,304 @@
+{
+ "A1": {
+  "W_baseline": 38428.0,
+  "W_hoisted": 20005.0,
+  "ratio": 1.9209197700574856,
+  "bits_gained": 0.9417972640542789,
+  "kdf_share_of_W": 0.959300510044759,
+  "derivation_units": 1564.0
+ },
+ "verdict_sweep": [
+  {
+   "arm": "baseline",
+   "k": 3,
+   "n": 12,
+   "W": 38428.0,
+   "T_cand": 118111600640.0,
+   "bits": 36.78135971352466,
+   "ev": 4538792589393920.0,
+   "verdict": "FEASIBLE",
+   "binding": "alu",
+   "days_eco": 0.5253232163650371,
+   "mwh": 0.16390084350589157
+  },
+  {
+   "arm": "baseline",
+   "k": 4,
+   "n": 12,
+   "W": 38428.0,
+   "T_cand": 544258255749120.0,
+   "bits": 48.951284714966974,
+   "ev": 2.0914756251927183e+19,
+   "verdict": "WALL",
+   "binding": "energy",
+   "days_eco": 2420.6893810100905,
+   "mwh": 755.2550868751482
+  },
+  {
+   "arm": "baseline",
+   "k": 5,
+   "n": 12,
+   "W": 38428.0,
+   "T_cand": 1.7834254524387164e+18,
+   "bits": 60.62935662007961,
+   "ev": 6.8533473286314994e+22,
+   "verdict": "INFEASIBLE",
+   "binding": "space",
+   "days_eco": 7932114.963693865,
+   "mwh": 2474819.868672486
+  },
+  {
+   "arm": "baseline",
+   "k": 4,
+   "n": 24,
+   "W": 38428.0,
+   "T_cand": 730213159796736.0,
+   "bits": 49.37531099747307,
+   "ev": 2.806063130466897e+19,
+   "verdict": "WALL",
+   "binding": "energy",
+   "days_eco": 3247.758252855205,
+   "mwh": 1013.300574890824
+  },
+  {
+   "arm": "A1",
+   "k": 3,
+   "n": 12,
+   "W": 20005.0,
+   "T_cand": 118111600640.0,
+   "bits": 36.78135971352466,
+   "ev": 2362822570803200.0,
+   "verdict": "FEASIBLE",
+   "binding": "alu",
+   "days_eco": 0.2734748345837037,
+   "mwh": 0.08532414839011555
+  },
+  {
+   "arm": "A1",
+   "k": 4,
+   "n": 12,
+   "W": 20005.0,
+   "T_cand": 544258255749120.0,
+   "bits": 48.951284714966974,
+   "ev": 1.0887886406261146e+19,
+   "verdict": "WALL",
+   "binding": "energy",
+   "days_eco": 1260.1720377617066,
+   "mwh": 393.1736757816525
+  },
+  {
+   "arm": "A1",
+   "k": 5,
+   "n": 12,
+   "W": 20005.0,
+   "T_cand": 1.7834254524387164e+18,
+   "bits": 60.62935662007961,
+   "ev": 3.567742617603652e+22,
+   "verdict": "INFEASIBLE",
+   "binding": "space",
+   "days_eco": 4129331.7333375607,
+   "mwh": 1288351.5008013188
+  },
+  {
+   "arm": "A1",
+   "k": 4,
+   "n": 24,
+   "W": 20005.0,
+   "T_cand": 730213159796736.0,
+   "bits": 49.37531099747307,
+   "ev": 1.4607914261733704e+19,
+   "verdict": "WALL",
+   "binding": "energy",
+   "days_eco": 1690.73081733029,
+   "mwh": 527.5080150070504
+  },
+  {
+   "arm": "A2b",
+   "k": 3,
+   "n": 12,
+   "W": 38428.0,
+   "T_cand": 536870912.0,
+   "bits": 29.0,
+   "ev": 20630875406336.0,
+   "verdict": "FEASIBLE",
+   "binding": "alu",
+   "days_eco": 0.0023878328016592593,
+   "mwh": 0.0007450038341176889
+  },
+  {
+   "arm": "A2b",
+   "k": 4,
+   "n": 12,
+   "W": 38428.0,
+   "T_cand": 1099511627776.0,
+   "bits": 40.0,
+   "ev": 4.225203283217613e+16,
+   "verdict": "FEASIBLE",
+   "binding": "alu",
+   "days_eco": 4.890281577798163,
+   "mwh": 1.525767852273027
+  },
+  {
+   "arm": "A2b",
+   "k": 5,
+   "n": 12,
+   "W": 38428.0,
+   "T_cand": 2251799813685248.0,
+   "bits": 51.0,
+   "ev": 8.653216324029671e+19,
+   "verdict": "WALL",
+   "binding": "energy",
+   "days_eco": 10015.296671330638,
+   "mwh": 3124.772561455159
+  },
+  {
+   "arm": "A2b",
+   "k": 4,
+   "n": 24,
+   "W": 38428.0,
+   "T_cand": 68719476736.0,
+   "bits": 36.0,
+   "ev": 2640752052011008.0,
+   "verdict": "FEASIBLE",
+   "binding": "alu",
+   "days_eco": 0.3056425986123852,
+   "mwh": 0.09536049076706418
+  },
+  {
+   "arm": "A1+A2b",
+   "k": 3,
+   "n": 12,
+   "W": 20005.0,
+   "T_cand": 536870912.0,
+   "bits": 29.0,
+   "ev": 10740102594560.0,
+   "verdict": "FEASIBLE",
+   "binding": "alu",
+   "days_eco": 0.0012430674299259258,
+   "mwh": 0.00038783703813688886
+  },
+  {
+   "arm": "A1+A2b",
+   "k": 4,
+   "n": 12,
+   "W": 20005.0,
+   "T_cand": 1099511627776.0,
+   "bits": 40.0,
+   "ev": 2.199573011365888e+16,
+   "verdict": "FEASIBLE",
+   "binding": "alu",
+   "days_eco": 2.545802096488296,
+   "mwh": 0.7942902541043484
+  },
+  {
+   "arm": "A1+A2b",
+   "k": 5,
+   "n": 12,
+   "W": 20005.0,
+   "T_cand": 2251799813685248.0,
+   "bits": 51.0,
+   "ev": 4.504725527277339e+19,
+   "verdict": "WALL",
+   "binding": "energy",
+   "days_eco": 5213.8026936080305,
+   "mwh": 1626.7064404057055
+  },
+  {
+   "arm": "A1+A2b",
+   "k": 4,
+   "n": 24,
+   "W": 20005.0,
+   "T_cand": 68719476736.0,
+   "bits": 36.0,
+   "ev": 1374733132103680.0,
+   "verdict": "FEASIBLE",
+   "binding": "alu",
+   "days_eco": 0.1591126310305185,
+   "mwh": 0.049643140881521775
+  }
+ ],
+ "A3": [
+  {
+   "prior": "1-word substitution (position known)",
+   "rank": 1535.25,
+   "note": "== F3 R0.Y one_word_typo (1535.25)"
+  },
+  {
+   "prior": "adjacent transposition (1 pair)",
+   "rank": 0.6875,
+   "note": "subset of F3 R0.S word_shuffled"
+  },
+  {
+   "prior": "contiguous k-word drop, k=4",
+   "rank": 1099511627776.0,
+   "note": "9 position sets vs C(12,4)=495 -> 55x; subsumed by A2b"
+  },
+  {
+   "prior": "repeated-word slip (one word doubled)",
+   "rank": 0.6875,
+   "note": "rank 11, no F3 flag"
+  },
+  {
+   "prior": "prefix confusion (first 4 letters)",
+   "rank": 0.0,
+   "note": "BIP39 wordlists are 4-letter prefix unique"
+  }
+ ],
+ "A5_m1000": {
+  "m": 1000,
+  "T_cand_delta_pct": 0.0,
+  "kdf_delta_pct": 0.0,
+  "derivation_full_ns": 62560000,
+  "derivation_amortised_ns": 61271290,
+  "derivation_saving_pct": 2.059958439897702,
+  "W_saving_pct": 0.0838392578328304
+ },
+ "A6": {
+  "30": {
+   "seed_table_bytes": 68719476736.0,
+   "breakeven_bytes": 8589934592.0,
+   "over_by_x": 8.0
+  },
+  "40": {
+   "seed_table_bytes": 70368744177664.0,
+   "breakeven_bytes": 8796093022208.0,
+   "over_by_x": 8.0
+  },
+  "44": {
+   "seed_table_bytes": 1125899906842624.0,
+   "breakeven_bytes": 140737488355328.0,
+   "over_by_x": 8.0
+  },
+  "50": {
+   "seed_table_bytes": 7.205759403792794e+16,
+   "breakeven_bytes": 9007199254740992.0,
+   "over_by_x": 8.0
+  }
+ },
+ "A7": {
+  "H_DK_bits": 512,
+  "I_U1_to_Ur__DK_bits": 512,
+  "reason": "DK = U_1 ^ ... ^ U_c and U_j = PRF(P,U_{j-1}), so DK is a deterministic function of U_1; I(U_1..U_r;DK)=H(DK).",
+  "extractable_speedup": 0.0,
+  "why": "recovering DK from U_r still costs c-r one-way iterations"
+ },
+ "A8": {
+  "44": {
+   "grover_queries": 3294198.658330571,
+   "toffoli_per_oracle": 424476672,
+   "total_toffoli": 1398310483395025.8,
+   "t_depth_at_1_per_layer": 1398310483395025.8
+  },
+  "50": {
+   "grover_queries": 26353589.266644567,
+   "toffoli_per_oracle": 424476672,
+   "total_toffoli": 1.1186483867160206e+16,
+   "t_depth_at_1_per_layer": 1.1186483867160206e+16
+  },
+  "model": {
+   "toffoli_per_64bit_add": 127,
+   "adds_per_compression": 816,
+   "comps_per_candidate": 4096
+  }
+ }
+}

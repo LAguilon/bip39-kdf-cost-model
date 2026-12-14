@@ -1,0 +1,224 @@
+{
+ "approximation": {
+  "fptas_by_eps": {
+   "1/10": [
+    "1",
+    39
+   ],
+   "1/100": [
+    "1",
+    39
+   ],
+   "1/2": [
+    "12941/13754",
+    39
+   ],
+   "1/4": [
+    "1",
+    39
+   ]
+  },
+  "fptas_guarantee_violations": 0,
+  "fptas_min_ratio_eps_0.1": "12941/13754",
+  "fptas_n": 156,
+  "greedy_plus_single_min_ratio": "10/17",
+  "greedy_plus_single_n": 374,
+  "greedy_unbounded": [
+   {
+    "C_big": 10,
+    "eps": "1/10",
+    "greedy": "1/10",
+    "opt_over_greedy": "9",
+    "optimal": "9/10"
+   },
+   {
+    "C_big": 100,
+    "eps": "1/100",
+    "greedy": "1/100",
+    "opt_over_greedy": "99",
+    "optimal": "99/100"
+   },
+   {
+    "C_big": 1000,
+    "eps": "1/1000",
+    "greedy": "1/1000",
+    "opt_over_greedy": "999",
+    "optimal": "999/1000"
+   },
+   {
+    "C_big": 10000,
+    "eps": "1/10000",
+    "greedy": "1/10000",
+    "opt_over_greedy": "9999",
+    "optimal": "9999/10000"
+   },
+   {
+    "C_big": 100000,
+    "eps": "1/100000",
+    "greedy": "1/100000",
+    "opt_over_greedy": "99999",
+    "optimal": "99999/100000"
+   },
+   {
+    "C_big": 1000000,
+    "eps": "1/1000000",
+    "greedy": "1/1000000",
+    "opt_over_greedy": "999999",
+    "optimal": "999999/1000000"
+   },
+   {
+    "C_big": 10000000,
+    "eps": "1/10000000",
+    "greedy": "1/10000000",
+    "opt_over_greedy": "9999999",
+    "optimal": "9999999/10000000"
+   }
+  ]
+ },
+ "counterexample": {
+  "B": "100",
+  "brute_set": [
+   0
+  ],
+  "brute_value": "11/20",
+  "c": [
+   "100",
+   "40"
+  ],
+  "dp_set": [
+   0
+  ],
+  "dp_value": "11/20",
+  "gap": "1/10",
+  "greedy_is_optimal": false,
+  "greedy_set": [
+   1
+  ],
+  "greedy_value": "9/20",
+  "p": [
+   "11/20",
+   "9/20"
+  ],
+  "ratios": [
+   "11/2000",
+   "9/800"
+  ],
+  "relative_loss": "2/11",
+  "user_claim_confirmed": true
+ },
+ "dp": {
+  "cost_dp_mismatches": 0,
+  "cost_indexed": {
+   "pseudopolynomial": true,
+   "space": "O(m*W) with traceback, O(W) without",
+   "time": "O(m*W), W = B*L (L = lcm of cost denominators)"
+  },
+  "instances_vs_bruteforce": 300,
+  "value_dp_mismatches": 0,
+  "value_indexed": {
+   "independent_of_B": true,
+   "time": "O(m*V), V = sum_j P_j <= D = common denominator of p",
+   "why": "sum p_j <= 1 bounds the value axis by 1, not by B"
+  }
+ },
+ "exactness": {
+  "budget_multiple_refuted": {
+   "B": "30",
+   "B_is_multiple_of_all": true,
+   "c": [
+    "6",
+    "10",
+    "15"
+   ],
+   "greedy": "4/5",
+   "greedy_set": [
+    0,
+    1
+   ],
+   "lcm": 30,
+   "opt_set": [
+    0,
+    2
+   ],
+   "optimal": "17/20",
+   "p": [
+    "1/2",
+    "3/10",
+    "7/20"
+   ]
+  },
+  "equal_costs": {
+   "greedy_optimal": 200,
+   "n": 200
+  },
+  "equal_values": {
+   "greedy_optimal": 200,
+   "n": 200
+  },
+  "matroid": {
+   "m3_disagreement": null,
+   "m3_holds": 2058,
+   "m3_local_pattern_agrees": true,
+   "m3_tested": 2268,
+   "m4_holds": 1868,
+   "m4_local_pattern_failures": 310,
+   "m4_tested": 2560,
+   "m4_witness": [
+    [
+     1,
+     1,
+     1,
+     2
+    ],
+    3,
+    "exchange=False pred=True"
+   ],
+   "why_it_does_not_help": "Rado-Edmonds guarantees greedy by VALUE; the density order equals the value order only when costs are equal, which is Theorem T1",
+   "witness_m3": "(6,6,10) at B=12: I={10}, J={6,6}, 16 > 12"
+  },
+  "proportional_costs_refuted": {
+   "B": "95",
+   "c": [
+    "10",
+    "90"
+   ],
+   "greedy": "1/10",
+   "greedy_set": [
+    0
+   ],
+   "opt_set": [
+    1
+   ],
+   "optimal": "9/10",
+   "p": [
+    "1/10",
+    "9/10"
+   ]
+  }
+ },
+ "model": "disjoint hypotheses, hard budget on the no-hit path => 0/1 knapsack",
+ "n1_counterexample_under_01": {
+  "B": "100",
+  "c": [
+   "100",
+   "1"
+  ],
+  "fractional_relaxation_value": "941/1000",
+  "integer_opt_set": [
+   0
+  ],
+  "integer_opt_value": "9/10",
+  "p": [
+   "9/10",
+   "1/20"
+  ],
+  "relaxation_is_unimplementable": true,
+  "relaxation_overstates_by": "41/1000"
+ },
+ "quoting_layer": {
+  "large_m_large_B": "branch and bound on the Dantzig (LP) bound, exact; or FPTAS O(m^3/eps) with a certified (1-eps) guarantee; the 1/2-approx greedy+max-single as the O(m log m) floor",
+  "large_m_small_B": "cost DP still exact; W = B/gcd(c) after dividing by the gcd",
+  "never": "greedy p/c alone \u2014 unbounded error, and its fractional dual lambda prices budget that cannot actually be spent",
+  "small_m": "cost DP, exact, O(m*B) \u2014 and its backward difference V[b]-V[b-1] IS the marginal price of budget, which is what a quote needs"
+ }
+}

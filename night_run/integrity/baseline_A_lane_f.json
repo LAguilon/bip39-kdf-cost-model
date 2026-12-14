@@ -1,0 +1,32 @@
+{
+  "digest": "9dc22568b39cf63a2edfeefa03d312e1f69339ff30b53531a6fdecd40c3046bc",
+  "files": {
+    "F1_real.json": "9fdea6b676c8aaaa6ea375e94a42359cc4d87e33b562b34606240473418df2d3",
+    "F1_real_result.json": "e4792724bd02fecb05ffd83409e508361003c02a3b26f7f7ef9399c121d4d38e",
+    "F3_grade.json": "a7fd06f7cbb6862b19e8a26cb8b135f1c04e3de1697c750a56b32372e4053c16",
+    "L1_APPEND.json": "548041b911fee253b8f9dc0f1ad59896de55d33abd4c2e9932d2ad1b4aee3c12",
+    "LEDGER.md": "4969430925e8cd7c2a74af1e3fec2cca0642c55fbc9944c8490c818118601842",
+    "REPORT.md": "7ba3da318e45f4b4e6f8eb2d5160c39503a83c12228a695b84cb8d6a031bba6b",
+    "STATUS.md": "e6cf57531c5ffaae57fd38622d10a4427397bd1613eaf2c320c99c7448f87416",
+    "admit.py": "db4a3614b4f55cdc5ad6743f64ca6973150b66dfc3a924d3aa8bcc608209935a",
+    "classify.py": "0533cdf4f3443b5c426b7532fab83250f9f014656de84ef22c8ba6346fe664df",
+    "f3_grade.py": "8486e1636bc65f28017f4ad90977f63693264f35eb6cc01096c80a96b5d7dc49",
+    "f3_grid.py": "69dbd667ee25f51dc36f42f8de338b38c6153d6afa4d85825ce102d518fa1e57",
+    "f3_ledger.py": "903e2467b300872acf7182b8805704c6b60e4b298de634f10096fcc791eaa2ca",
+    "fanout_gate.py": "f592f344ddf26306aa6d84b2ee788f1f7b59bb600670b8c643b3ffdaf633a97a",
+    "l1_landmarks.py": "c25bfc594eed3653132c01d85e1ef4dba137cfd55861301f891d9403bb3344e6",
+    "ledger.json": "15d7bbabad832e98c203b43740df8e87647ef13b63d51cde2116136baf1d13ec",
+    "spec_F3.py": "92bf7f5c6e170722d493297d928a58c67075ee382642ede224a7a05c5f5572ef",
+    "stage4.py": "d3d9b21d09f7bb21df9765412567419cd4bb58fc7a63052744b1269343b28151",
+    "tests_admit.py": "1a5f780e76838ffe6de8dc925febe3df6d5dddc5b6fdde875825957aef897431",
+    "tests_f3.py": "842cc7aa9922897dfe7e931de6a886f409a2b31de271d54e1db787a81cc36cc1",
+    "tests_l1.py": "c65ae483d04dd7153c7655a7797b72dfaaeeacf7424089487f694115265ccf47",
+    "tests_passphrase_symmetry.py": "3e866d1cfd8a30ea19c23ca31acaddf3e2393a13ee60ef64b58df83b8b4979d5",
+    "tests_positions_known.py": "4785a62557ac1647af9f529dde760b15115fbcadbbe200191e30fcddd4f86797",
+    "tests_shortcircuit.py": "80a3631d472d4e2e7764c73b0551b2e3c7f867d1f83d30e07be9080ee237318d",
+    "tests_stage4.py": "cb2db46b69259b20162b99f16890ed0ea498920a825c88713ac17fe9253510bd"
+  },
+  "n_files": 24,
+  "root_rel": "lane_f",
+  "version": "octomath-tree-v2"
+}

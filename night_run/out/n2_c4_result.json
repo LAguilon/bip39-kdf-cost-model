@@ -1,0 +1,227 @@
+{
+ "finite_rho": {
+  "argmax_rho": "3/10",
+  "exceeds_2_133": true,
+  "gains": [
+   3.657142857142857,
+   2.618181818181818,
+   2.446282372598162,
+   2.3226084538375975,
+   2.2164495450785773,
+   2.2241441853016504,
+   2.133051250606669
+  ],
+  "max": 3.657142857142857,
+  "max_excess_over_2_133": 1.524142857142857,
+  "min": 2.133051250606669,
+  "monotone_decreasing": false
+ },
+ "limit": {
+  "closed_form": "24 * (lambda_alpha / q_alpha)^4",
+  "constant": 2.1378605978392584,
+  "constant_99": 3.029920091220362,
+  "convergence": [
+   {
+    "K": 663,
+    "K_over_inv_eps": 6.630000000000006,
+    "eps": "1/100",
+    "gain": "1253942144/583781745",
+    "gain_float": 2.147963951836144,
+    "m": 364,
+    "m_closed_form": 364.980284462373,
+    "rho": "99/100"
+   },
+   {
+    "K": 6675,
+    "K_over_inv_eps": 6.675000000000006,
+    "eps": "1/1000",
+    "gain": "59033436291072/27613602317917",
+    "gain_float": 2.1378390117818253,
+    "m": 3648,
+    "m_closed_form": 3649.80284462373,
+    "rho": "999/1000"
+   },
+   {
+    "K": 66802,
+    "K_over_inv_eps": 6.680199999999264,
+    "eps": "1/10000",
+    "gain": "1774306608937558081/829872989416891915",
+    "gain_float": 2.1380459800050486,
+    "m": 36497,
+    "m_closed_form": 36498.028446241355,
+    "rho": "9999/10000"
+   },
+   {
+    "K": 668073,
+    "K_over_inv_eps": 6.6807299999695955,
+    "eps": "1/100000",
+    "gain": "17744816298999829134481/8300245536767845914275",
+    "gain_float": 2.1378664306248636,
+    "m": 364979,
+    "m_closed_form": 364980.28446403437,
+    "rho": "99999/100000"
+   },
+   {
+    "K": 6680778,
+    "K_over_inv_eps": 6.68077800019211,
+    "eps": "1/1000000",
+    "gain": "177450496700658410613753616/83003722634925247682370585",
+    "gain_float": 2.13786190628025,
+    "m": 3649802,
+    "m_closed_form": 3649802.8445187807,
+    "rho": "999999/1000000"
+   },
+   {
+    "K": 66807825,
+    "K_over_inv_eps": 6.680782496483531,
+    "eps": "1/10000000",
+    "gain": "65722456605366960923076187683/30742160908623767831980582963",
+    "gain_float": 2.137860666357079,
+    "m": 36498027,
+    "m_closed_form": 36498028.46544828,
+    "rho": "9999999/10000000"
+   }
+  ],
+  "lambda_alpha": 3.6498028446237334,
+  "lambda_alpha_99": 5.987699616833257,
+  "max_abs_error_last3": 5.832785605175417e-06,
+  "q_alpha": 6.680783068255863,
+  "q_alpha_99": 10.045117514831606,
+  "what_it_bounds": "enumeration-count ratio (= KDF ratio) at equal recall, rho -> 1; not a finite-rho upper bound, not total work"
+ },
+ "model": {
+  "K_def": "min K with P(sum of 4 Geom(rho) <= K) >= alpha",
+  "calibration": "both at recall alpha = 9/10",
+  "hard_count": "m^4 tuples from the top m words per slot",
+  "m_def": "min m with (1-rho^m)^4 >= alpha",
+  "posterior": "p_r = (1-rho) rho^r per slot, four iid slots",
+  "soft_count": "C(K+4,4) tuples with S <= K"
+ },
+ "table": [
+  {
+   "K": 4,
+   "claimed": {
+    "K": 4,
+    "gain": "3.657",
+    "m": 4,
+    "n_hard": 256,
+    "n_soft": 70,
+    "rho": "0.30"
+   },
+   "gain": "128/35",
+   "m": 4,
+   "matches": true,
+   "n_hard": 256,
+   "n_soft": 70,
+   "rho": "3/10"
+  },
+  {
+   "K": 8,
+   "claimed": {
+    "K": 8,
+    "gain": "2.618",
+    "m": 6,
+    "n_hard": 1296,
+    "n_soft": 495,
+    "rho": "0.50"
+   },
+   "gain": "144/55",
+   "m": 6,
+   "matches": true,
+   "n_hard": 1296,
+   "n_soft": 495,
+   "rho": "1/2"
+  },
+  {
+   "K": 17,
+   "claimed": {
+    "K": 17,
+    "gain": "2.446",
+    "m": 11,
+    "n_hard": 14641,
+    "n_soft": 5985,
+    "rho": "0.70"
+   },
+   "gain": "14641/5985",
+   "m": 11,
+   "matches": true,
+   "n_hard": 14641,
+   "n_soft": 5985,
+   "rho": "7/10"
+  },
+  {
+   "K": 28,
+   "claimed": {
+    "K": 28,
+    "gain": "2.323",
+    "m": 17,
+    "n_hard": 83521,
+    "n_soft": 35960,
+    "rho": "0.80"
+   },
+   "gain": "83521/35960",
+   "m": 17,
+   "matches": true,
+   "n_hard": 83521,
+   "n_soft": 35960,
+   "rho": "4/5"
+  },
+  {
+   "K": 61,
+   "claimed": {
+    "K": 61,
+    "gain": "2.216",
+    "m": 35,
+    "n_hard": 1500625,
+    "n_soft": 677040,
+    "rho": "0.90"
+   },
+   "gain": "42875/19344",
+   "m": 35,
+   "matches": true,
+   "n_hard": 1500625,
+   "n_soft": 677040,
+   "rho": "9/10"
+  },
+  {
+   "K": 128,
+   "claimed": {
+    "K": 128,
+    "gain": "2.224",
+    "m": 72,
+    "n_hard": 26873856,
+    "n_soft": 12082785,
+    "rho": "0.95"
+   },
+   "gain": "8957952/4027595",
+   "m": 72,
+   "matches": true,
+   "n_hard": 26873856,
+   "n_soft": 12082785,
+   "rho": "19/20"
+  },
+  {
+   "K": 329,
+   "claimed": {
+    "K": 329,
+    "gain": "2.133",
+    "m": 181,
+    "n_hard": 1073283121,
+    "n_soft": 503167995,
+    "rho": "0.98"
+   },
+   "gain": "1073283121/503167995",
+   "m": 181,
+   "matches": true,
+   "n_hard": 1073283121,
+   "n_soft": 503167995,
+   "rho": "49/50"
+  }
+ ],
+ "table_all_match": true,
+ "verdict": {
+  "n1_called_it_a_bound": "refuted: 2.224 > 2.133 at rho=0.95, and the limit is 2.1380, so 2.133 is neither a bound nor the limit",
+  "n1_constant_reproduced": true,
+  "true_limit": 2.1378605978392584
+ }
+}
